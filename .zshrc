@@ -30,7 +30,7 @@ bindkey '^[[F' end-of-line                        # end
 bindkey '^[[Z' undo                               # shift + tab undo last action
 
 # Enable completion features
-source ~/zsh-autocomplete/zsh-autocomplete.plugin.zsh
+source ~/.zsh-autocomplete/zsh-autocomplete.plugin.zsh
 
 zstyle ':completion:*:*:*:*:*' menu select
 zstyle ':completion:*' auto-description 'specify: %d'
@@ -97,6 +97,13 @@ alias tools='cd ~/Desktop/Tools'
 # Requires "zsh-syntax-highlighting" from apt
 source ~/.zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 source ~/.zsh-autocomplete/zsh-autocomplete.plugin.zsh
+ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE='fg=#999'
+
+# # enable auto-suggestions based on the history
+# if [ -f /usr/share/zsh-autosuggestions/zsh-autosuggestions.zsh ]; then
+#     . /usr/share/zsh-autosuggestions/zsh-autosuggestions.zsh
+#     # change suggestion color
+# fi
 # Select all suggestion instead of top on result only
 zstyle ':autocomplete:tab:*' insert-unambiguous yes
 zstyle ':autocomplete:tab:*' widget-style menu-select
